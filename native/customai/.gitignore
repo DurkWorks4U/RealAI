@@ -1,0 +1,9 @@
+# build output
+build/
+# fetched dependencies (clone via third_party/fetch.sh)
+third_party/Dobby/
+third_party/KittyMemory/
+third_party/llama.cpp/
+third_party/json.hpp
+# model files
+*.gguf
